@@ -1,0 +1,21 @@
+# Pasos para subir este proyecto a GitHub
+
+1. Crea un repositorio público en GitHub con este nombre:
+
+app-ranking-gaming
+
+2. Abre esta carpeta en Visual Studio Code.
+
+3. En la terminal ejecuta:
+
+git init
+git add .
+git commit -m "Primer commit de app ranking gaming"
+git branch -M main
+git remote add origin https://github.com/SantyMzs/app-ranking-gaming.git
+git push -u origin main
+
+4. Si aparece el error "remote origin already exists", usa:
+
+git remote set-url origin https://github.com/SantyMzs/app-ranking-gaming.git
+git push -u origin main
